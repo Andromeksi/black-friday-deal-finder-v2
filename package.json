@@ -1,0 +1,1 @@
+{"description":"Real Deal Radar — Black Friday deals scored against 90-day price history","name":"real-deal-radar","private":true,"scripts":{"build":"node main.ts","serve":"node serve.ts","test":"node --test tests/scoring.test.mjs"},"type":"module","version":"1.0.0"}
